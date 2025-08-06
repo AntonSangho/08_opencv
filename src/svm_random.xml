@@ -1,0 +1,72 @@
+<?xml version="1.0"?>
+<opencv_storage>
+<opencv_ml_svm>
+  <format>3</format>
+  <svmType>C_SVC</svmType>
+  <kernel>
+    <type>RBF</type>
+    <gamma>1.0000000000000001e-05</gamma></kernel>
+  <C>2.5</C>
+  <term_criteria><epsilon>1.1920928955078125e-07</epsilon>
+    <iterations>1000</iterations></term_criteria>
+  <var_count>2</var_count>
+  <class_count>2</class_count>
+  <class_labels type_id="opencv-matrix">
+    <rows>2</rows>
+    <cols>1</cols>
+    <dt>i</dt>
+    <data>
+      0 1</data></class_labels>
+  <sv_total>20</sv_total>
+  <support_vectors>
+    <_>
+      129. 90.</_>
+    <_>
+      43. 138.</_>
+    <_>
+      16. 150.</_>
+    <_>
+      156. 34.</_>
+    <_>
+      151. 129.</_>
+    <_>
+      155. 106.</_>
+    <_>
+      120. 117.</_>
+    <_>
+      111. 151.</_>
+    <_>
+      82. 140.</_>
+    <_>
+      121. 54.</_>
+    <_>
+      177. 124.</_>
+    <_>
+      190. 114.</_>
+    <_>
+      150. 104.</_>
+    <_>
+      176. 125.</_>
+    <_>
+      203. 119.</_>
+    <_>
+      114. 149.</_>
+    <_>
+      103. 196.</_>
+    <_>
+      150. 163.</_>
+    <_>
+      134. 175.</_>
+    <_>
+      109. 210.</_></support_vectors>
+  <decision_functions>
+    <_>
+      <sv_count>20</sv_count>
+      <rho>0.028252942677958692</rho>
+      <alpha>
+        2.5 2.5 0.64302796217030023 2.5 2.5 2.5 2.5 2.5 2.5
+        1.272909236712533 -2.5 -2.5 -2.5 -2.5 -0.79645870773925498 -2.5
+        -2.5 -2.5 -2.5 -1.1194784911435782</alpha>
+      <index>
+        0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19</index></_></decision_functions></opencv_ml_svm>
+</opencv_storage>
